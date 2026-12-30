@@ -18,3 +18,12 @@ print("Multiplication:", multiply(10, 20))
 ###
 def divide(a, b):
     return a / b
+
+
+def dividee(a, b):
+    if b == 0:
+        return "Cannot divide by zero"
+    return a / b
+
+
+print("Division:", divide(20, 5))
