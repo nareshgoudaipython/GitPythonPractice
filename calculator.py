@@ -27,3 +27,13 @@ def dividee(a, b):
 
 
 print("Division:", divide(20, 5))
+
+
+def divide(a, b):
+    if b == 0:
+        return "Cannot divide by zero"
+    return a / b
+
+
+print("Division:", divide(20, 5))
+print("Calculator application updated!")
